@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-05'
+  last_updated: '2026-12-13'
 papers:
   Rn30BUYAAAAJ:2osOgNQ5qMEC:
     citations: 3
@@ -10,7 +10,7 @@ papers:
     title: 'MOSS: Mode-Oriented Source Shaping for Robot Flow Matching Policies'
     year: '2026'
   Rn30BUYAAAAJ:8k81kl-MbHgC:
-    citations: 108
+    citations: 110
     title: 'IoT-LLM: A framework for enhancing large language model reasoning from real-world sensor data'
     year: '2026'
   Rn30BUYAAAAJ:IjCSPb-OGe4C:
@@ -26,11 +26,11 @@ papers:
     title: ' Flow Matching for Robot Foundation Models'
     year: '2026'
   Rn30BUYAAAAJ:Tyk-4Ss8FVUC:
-    citations: 17
+    citations: 19
     title: Feedback World Model Enables Precise Guidance of Diffusion Policy
     year: '2026'
   Rn30BUYAAAAJ:UebtZRa9Y70C:
-    citations: 2
+    citations: 3
     title: 'OccamToken: Efficient VLM Inference with Training-Free and Budget-Adaptive Token Pruning'
     year: '2026'
   Rn30BUYAAAAJ:W7OEmFMy1HYC:
@@ -38,7 +38,7 @@ papers:
     title: 'MARS Policy: Multimodality Only When It Matters'
     year: '2026'
   Rn30BUYAAAAJ:Y0pCki6q_DkC:
-    citations: 11
+    citations: 12
     title: 'FLASH: Efficient Visuomotor Policy via Sparse Sampling'
     year: '2026'
   Rn30BUYAAAAJ:Zph67rFs4hoC:
@@ -54,14 +54,14 @@ papers:
     title: 'TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation'
     year: '2026'
   Rn30BUYAAAAJ:roLk4NBRz8UC:
-    citations: 44
+    citations: 51
     title: Action-to-action flow matching
     year: '2026'
   Rn30BUYAAAAJ:ufrVoPGSRksC:
-    citations: 1
+    citations: 2
     title: 'APEX: Adaptive Policy Execution for Precise Manipulation'
     year: '2026'
   Rn30BUYAAAAJ:zYLM7Y9cAGgC:
-    citations: 71
+    citations: 75
     title: 'World Model for Robot Learning: A Comprehensive Survey'
     year: '2026'
