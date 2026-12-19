@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-15'
+  last_updated: '2026-12-19'
 papers:
   Rn30BUYAAAAJ:2osOgNQ5qMEC:
     citations: 4
@@ -26,7 +26,7 @@ papers:
     title: ' Flow Matching for Robot Foundation Models'
     year: '2026'
   Rn30BUYAAAAJ:Tyk-4Ss8FVUC:
-    citations: 23
+    citations: 24
     title: Feedback World Model Enables Precise Guidance of Diffusion Policy
     year: '2026'
   Rn30BUYAAAAJ:UebtZRa9Y70C:
@@ -38,7 +38,7 @@ papers:
     title: 'MARS Policy: Multimodality Only When It Matters'
     year: '2026'
   Rn30BUYAAAAJ:Y0pCki6q_DkC:
-    citations: 14
+    citations: 15
     title: 'FLASH: Efficient Visuomotor Policy via Sparse Sampling'
     year: '2026'
   Rn30BUYAAAAJ:Zph67rFs4hoC:
@@ -54,7 +54,7 @@ papers:
     title: 'TOPS: Reshaping flow source and transport for multi-task robot manipulation'
     year: '2026'
   Rn30BUYAAAAJ:roLk4NBRz8UC:
-    citations: 54
+    citations: 56
     title: Action-to-action flow matching
     year: '2026'
   Rn30BUYAAAAJ:ufrVoPGSRksC:
@@ -62,6 +62,6 @@ papers:
     title: 'APEX: Adaptive Policy Execution for Precise Manipulation'
     year: '2026'
   Rn30BUYAAAAJ:zYLM7Y9cAGgC:
-    citations: 78
+    citations: 82
     title: 'World Model for Robot Learning: A Comprehensive Survey'
     year: '2026'
