@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-19'
+  last_updated: '2026-12-21'
 papers:
   Rn30BUYAAAAJ:2osOgNQ5qMEC:
     citations: 4
@@ -62,6 +62,6 @@ papers:
     title: 'APEX: Adaptive Policy Execution for Precise Manipulation'
     year: '2026'
   Rn30BUYAAAAJ:zYLM7Y9cAGgC:
-    citations: 82
+    citations: 83
     title: 'World Model for Robot Learning: A Comprehensive Survey'
     year: '2026'
