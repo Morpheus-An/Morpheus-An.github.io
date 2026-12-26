@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-24'
+  last_updated: '2026-12-26'
 papers:
   Rn30BUYAAAAJ:2osOgNQ5qMEC:
     citations: 4
@@ -10,7 +10,7 @@ papers:
     title: 'MOSS: Mode-Oriented Source Shaping for Robot Flow Matching Policies'
     year: '2026'
   Rn30BUYAAAAJ:8k81kl-MbHgC:
-    citations: 110
+    citations: 112
     title: 'IoT-LLM: A framework for enhancing large language model reasoning from real-world sensor data'
     year: '2026'
   Rn30BUYAAAAJ:IjCSPb-OGe4C:
@@ -26,11 +26,15 @@ papers:
     title: ' Flow Matching for Robot Foundation Models'
     year: '2026'
   Rn30BUYAAAAJ:Tyk-4Ss8FVUC:
-    citations: 23
+    citations: 24
     title: Feedback World Model Enables Precise Guidance of Diffusion Policy
     year: '2026'
+  Rn30BUYAAAAJ:ULOm3_A8WrAC:
+    citations: 1
+    title: 'Dataset as Policy: Generalizing Dexterity through Agentic Composition'
+    year: '2026'
   Rn30BUYAAAAJ:UebtZRa9Y70C:
-    citations: 5
+    citations: 6
     title: 'OccamToken: Efficient VLM Inference with Training-Free and Budget-Adaptive Token Pruning'
     year: '2026'
   Rn30BUYAAAAJ:W7OEmFMy1HYC:
@@ -41,6 +45,10 @@ papers:
     citations: 15
     title: 'FLASH: Efficient Visuomotor Policy via Sparse Sampling'
     year: '2026'
+  Rn30BUYAAAAJ:YOwf2qJgpHMC:
+    citations: 1
+    title: 'SuperServo: How Can Precise System 0 Empower System 2 for Robotics?'
+    year: '2026'
   Rn30BUYAAAAJ:Zph67rFs4hoC:
     citations: 0
     title: 'Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine'
@@ -50,11 +58,11 @@ papers:
     title: 'Efuf: Efficient fine-grained unlearning framework for mitigating hallucinations in multimodal large language models'
     year: '2024'
   Rn30BUYAAAAJ:kNdYIx-mwKoC:
-    citations: 2
+    citations: 3
     title: 'TOPS: Reshaping flow source and transport for multi-task robot manipulation'
     year: '2026'
   Rn30BUYAAAAJ:roLk4NBRz8UC:
-    citations: 56
+    citations: 57
     title: Action-to-action flow matching
     year: '2026'
   Rn30BUYAAAAJ:ufrVoPGSRksC:
@@ -62,6 +70,6 @@ papers:
     title: 'APEX: Adaptive Policy Execution for Precise Manipulation'
     year: '2026'
   Rn30BUYAAAAJ:zYLM7Y9cAGgC:
-    citations: 84
+    citations: 89
     title: 'World Model for Robot Learning: A Comprehensive Survey'
     year: '2026'
